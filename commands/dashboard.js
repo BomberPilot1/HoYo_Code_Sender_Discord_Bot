@@ -1,6 +1,6 @@
 'use strict';
 
-const { SlashCommandBuilder, EmbedBuilder } = require('discord.js');
+const { SlashCommandBuilder, EmbedBuilder, MessageFlags } = require('discord.js');
 const { BaseCommand } = require('../utils/commands/BaseCommand');
 
 class DashboardCommand extends BaseCommand {
@@ -9,7 +9,6 @@ class DashboardCommand extends BaseCommand {
             data: new SlashCommandBuilder()
                 .setName('dashboard')
                 .setDescription('Get the link to the web dashboard'),
-            deferEphemeral: true,
             errorKey: 'commands.dashboard.error'
         });
     }
@@ -44,7 +43,7 @@ class DashboardCommand extends BaseCommand {
             })
             .setTimestamp();
 
-        await ctx.interaction.editReply({ embeds: [embed] });
+        await ctx.interaction.reply({ embeds: [embed], flags: MessageFlags.Ephemeral });
     }
 }
 
