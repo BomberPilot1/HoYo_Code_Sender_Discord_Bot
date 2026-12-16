@@ -12,13 +12,12 @@
   "dependencies": {
     "@top-gg/sdk": "^3.1.6",
     "axios": "1.21.1",
-    "cheerio": "^1.0.0",
     "cors": "^2.8.5",
     "discord.js": "14.27.0",
     "dotenv": "^16.4.5",
     "express": "4.22.3",
     "express-rate-limit": "^7.5.0",
-    "mongoose": "8.24.10",
+    "mongoose": "9.13.6",
     "topgg-autoposter": "^2.0.2"
   },
   "devDependencies": {
@@ -26,13 +25,13 @@
   },
   "overrides": {
     "undici": "6.29.1",
-    "minimatch": "11.0.9",
+    "minimatch": "11.0.13",
     "nodemon": {
-      "minimatch": "11.0.9"
+      "minimatch": "11.0.13"
     }
   },
   "engines": {
-    "node": ">=16.9.0"
+    "node": ">=20.19.0"
   },
   "repository": {
     "type": "git",
